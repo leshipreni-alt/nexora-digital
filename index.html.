@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA DIGITAL | We Build Your Digital Future</title>
+<meta name="description" content="We create custom websites, digital platforms and smart business solutions tailored to your needs.">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    background:#080b12;
+    color:#fff;
+    font-family:Arial, sans-serif;
+    overflow-x:hidden;
+}
+:root{
+    --blue:#3985ff;
+    --light:#8db8ff;
+    --gray:#a7afc0;
+    --card:#101725;
+}
+header{
+    width:100%;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:absolute;
+    top:0;
+    z-index:10;
+    border-bottom:1px solid rgba(255,255,255,.07);
+}
+.logo{
+    font-size:25px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+.logo span{
+    color:var(--blue);
+}
+nav{
+    display:flex;
+    gap:30px;
+}
+nav a{
+    color:#cbd2df;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+nav a:hover{
+    color:var(--blue);
+}
+.contact-top{
+    background:var(--blue);
+    padding:12px 22px;
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:13px;
+}
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:150px 10% 100px;
+    position:relative;
+    background:
+    radial-gradient(circle at 75% 40%,rgba(35,104,220,.19),transparent 35%),
+    radial-gradient(circle at 20% 80%,rgba(24,70,150,.13),transparent 35%);
+}
+.hero-content{
+    max-width:850px;
+}
+.tag{
+    display:inline-block;
+    border:1px solid rgba(57,133,255,.4);
+    color:#8db8ff;
+    padding:10px 17px;
+    border-radius:30px;
+    font-size:12px;
+    letter-spacing:2px;
+    margin-bottom:30px;
+}
+.hero h1{
+    font-size:clamp(42px,7vw,82px);
+    line-height:1.08;
+    font-weight:900;
+    margin-bottom:25px;
+}
+.hero h1 span{
+    color:var(--blue);
+}
+.hero p{
+    color:var(--gray);
+    font-size:18px;
+    line-height:1.8;
+    max-width:650px;
+    margin-bottom:35px;
+}
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+.btn{
+    padding:16px 27px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+.primary{
+    background:var(--blue);
+    color:white;
+}
+.secondary{
+    border:1px solid #35445e;
+    color:white;
+}
+.btn:hover{
+    transform:translateY(-4px);
+}
+section{
+    padding:100px 9%;
+}
+.section-title{
+    text-align:center;
+    margin-bottom:55px;
+}
+.section-title h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+.section-title p{
+    color:var(--gray);
+    line-height:1.7;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+.service-card{
+    background:var(--card);
+    border:1px solid #202c40;
+    padding:35px 28px;
+    border-radius:15px;
+    transition:.3s;
+}
+.service-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--blue);
+}
+.icon{
+    font-size:35px;
+    margin-bottom:22px;
+}
+.service-card h3{
+    font-size:21px;
+    margin-bottom:15px;
+}
+.service-card p{
+    color:var(--gray);
+    font-size:14px;
+    line-height:1.8;
+}
+.about{
+    background:#0c111c;
+}
+.about-content{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+.about-content h2{
+    font-size:38px;
+    margin-bottom:25px;
+}
+.about-content p{
+    color:var(--gray);
+    font-size:16px;
+    line-height:2;
+}
+.highlight{
+    color:var(--blue);
+}
+.cta{
+    text-align:center;
+    background:
+    radial-gradient(circle at center,rgba(57,133,255,.17),transparent 65%);
+}
+.cta h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+.cta p{
+    color:var(--gray);
+    margin-bottom:30px;
+    line-height:1.7;
+}
+footer{
+    padding:35px 8%;
+    border-top:1px solid #202c40;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+footer p{
+    color:#788398;
+    font-size:13px;
+}
+footer strong{
+    letter-spacing:2px;
+}
+footer span{
+    color:var(--blue);
+}
+@media(max-width:850px){
+    nav{
+        display:none;
+    }
+    .services{
+        grid-template-columns:1fr;
+    }
+    .hero{
+        padding:150px 7% 90px;
+    }
+    section{
+        padding:75px 7%;
+    }
+    .section-title h2,
+    .about-content h2,
+    .cta h2{
+        font-size:30px;
+    }
+    footer{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">NEXORA<span>.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="contact-top">LET'S TALK</a>
+</header>
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tag">NEXORA DIGITAL AGENCY</div>
+        <h1>
+            WE BUILD<br>
+            YOUR <span>DIGITAL</span><br>
+            FUTURE.
+        </h1>
+        <p>
+            We transform your ideas into powerful digital experiences.
+            Custom websites, business platforms and smart solutions
+            designed around your vision.
+        </p>
+        <div class="buttons">
+            <a href="#contact" class="btn primary">START YOUR PROJECT →</a>
+            <a href="#services" class="btn secondary">EXPLORE SERVICES</a>
+        </div>
+    </div>
+</section>
+<section id="services">
+    <div class="section-title">
+        <h2>What We Create</h2>
+        <p>Digital solutions built around your business and your ideas.</p>
+    </div>
+    <div class="services">
+        <div class="service-card">
+            <div class="icon">🌐</div>
+            <h3>Custom Websites</h3>
+            <p>
+                Professional and modern websites designed
+                to represent your brand and attract customers.
+            </p>
+        </div>
+        <div class="service-card">
+            <div class="icon">⚙️</div>
+            <h3>Business Platforms</h3>
+            <p>
+                Custom systems for bookings, orders,
+                customers and everyday business operations.
+            </p>
+        </div>
+        <div class="service-card">
+            <div class="icon">📊</div>
+            <h3>Admin Dashboards</h3>
+            <p>
+                Powerful administration panels to manage
+                your business from one place.
+            </p>
+        </div>
+        <div class="service-card">
+            <div class="icon">🛒</div>
+            <h3>Online Stores</h3>
+            <p>
+                Digital stores where customers can explore
+                products and place orders online.
+            </p>
+        </div>
+        <div class="service-card">
+            <div class="icon">💳</div>
+            <h3>Payment Systems</h3>
+            <p>
+                Integration of online payment solutions
+                for supported businesses and platforms.
+            </p>
+        </div>
+        <div class="service-card">
+            <div class="icon">✨</div>
+            <h3>Custom Solutions</h3>
+            <p>
+                Have a unique idea? We develop digital
+                solutions tailored to your specific needs.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="about" id="about">
+    <div class="about-content">
+        <h2>Your Idea. <span class="highlight">Our Technology.</span></h2>
+        <p>
+            At NEXORA DIGITAL, we believe every business deserves
+            the right digital tools. We work with your ideas,
+            understand your needs and build customized platforms
+            that help your business move forward.
+            <br><br>
+            We don't just build websites.
+            We build solutions.
+        </p>
+    </div>
+</section>
+<section class="cta" id="contact">
+    <h2>READY TO BUILD SOMETHING?</h2>
+    <p>
+        Tell us about your idea and let's turn it into
+        a digital reality.
+    </p>
+    <a href="mailto:contact@nexoradigital.com"
+       class="btn primary">
+       CONTACT US →
+    </a>
+</section>
+</main>
+<footer>
+    <strong>NEXORA<span>.</span> DIGITAL</strong>
+    <p>© 2026 NEXORA DIGITAL. All rights reserved.</p>
+    <p>We build your digital future.</p>
+</footer>
+</body>
+</html>
